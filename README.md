@@ -1,5 +1,7 @@
 # Backrooms game
 
+<img width="960" height="535" alt="image" src="https://github.com/user-attachments/assets/a35c6f32-8bb2-47cf-9b7b-a3ca76147bd8" />
+
 I'm making a backrooms game to figure out how unity works. It is kinda ass but it doesnt matter. It's a platformer!
 
 How to play:
